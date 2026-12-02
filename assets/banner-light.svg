@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Hoshino - quiet code, distant stars">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Kal - quiet code, distant stars">
   <rect width="1200" height="280" fill="#ffffff"/>
   <g stroke="#d4d4d8" stroke-width="1" fill="none" opacity="0.9">
     <path d="M948 74 L1012 112 L1082 62 M1012 112 L986 182 M1012 112 L1124 146"/>
@@ -8,8 +8,8 @@
     <circle cx="1082" cy="62" r="2"/><circle cx="986" cy="182" r="2"/>
     <circle cx="1124" cy="146" r="2.5"/>
   </g>
-  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4" fill="#a1a1aa">TRANSPARENT-FISH</text>
-  <text x="62" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="58" letter-spacing="1" fill="#18181b">Hoshino</text>
-  <line x1="64" y1="188" x2="1136" y2="188" stroke="#e4e4e7" stroke-width="1"/>
-  <text x="64" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#71717a">quiet code, distant stars — walking toward NOIP</text>
+  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4" fill="#a1a1aa">@KAUMKLY</text>
+  <text x="62" y="160" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="64" letter-spacing="1" fill="#18181b">Kal</text>
+  <line x1="64" y1="192" x2="1136" y2="192" stroke="#e4e4e7" stroke-width="1"/>
+  <text x="64" y="226" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#71717a">quiet code, distant stars</text>
 </svg>
