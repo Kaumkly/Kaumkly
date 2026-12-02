@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="280" viewBox="0 0 1200 280" role="img" aria-label="Hoshino - quiet code, distant stars">
+  <rect width="1200" height="280" fill="#0d1117"/>
+  <g stroke="#30363d" stroke-width="1" fill="none" opacity="0.9">
+    <path d="M948 74 L1012 112 L1082 62 M1012 112 L986 182 M1012 112 L1124 146"/>
+  </g>
+  <g fill="#6e7681">
+    <circle cx="948" cy="74" r="2.5"/><circle cx="1012" cy="112" r="3.5"/>
+    <circle cx="1082" cy="62" r="2"/><circle cx="986" cy="182" r="2"/>
+    <circle cx="1124" cy="146" r="2.5"/>
+  </g>
+  <text x="64" y="92" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13" letter-spacing="4" fill="#6e7681">TRANSPARENT-FISH</text>
+  <text x="62" y="156" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="58" letter-spacing="1" fill="#e6edf3">Hoshino</text>
+  <line x1="64" y1="188" x2="1136" y2="188" stroke="#21262d" stroke-width="1"/>
+  <text x="64" y="222" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="16" fill="#8b949e">quiet code, distant stars — walking toward NOIP</text>
+</svg>
