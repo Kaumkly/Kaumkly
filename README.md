@@ -1,45 +1,58 @@
-<div align="center">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/banner-light.svg">
+  <img alt="Hoshino" src="./assets/banner-light.svg" width="100%">
+</picture>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=40&pause=1&multiline=true&width=435&lines=Hello%2C+I'm+Hoshino!)](https://git.io/typing-svg)
+<br>
 
-</div>
-<h2>📊 GitHub Stats</h2></summary>
+> *My love shines, dims, and flickers. Does that make me a star?*
 
-<div align="center">
+Kal, or 星野 — Mengzi No.1 High School, Yunnan.
+OI since a summer camp in 2022: C++ for the judge, Go for the things I want to exist,
+TypeScript for the parts that need a window. Arch + Wayland underneath all of it.
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Transparent-fish&langs_count=4)](https://github-stats-extended.vercel.app/api/top-langs?username=Transparent-fish&langs_count=4)
-[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Transparent-fish&show_icons=true&include_all_commits=true)](https://github-stats-extended.vercel.app/api?username=Transparent-fish&show_icons=true&include_all_commits=true)
+Lately the commits lean toward tooling — an editor extension, and a judge for AI olympiads —
+while the problem sets keep running underneath. Notes and travelogues land at
+[星野の部屋](https://www.cheese-zzz.cloud/) — 何気ない日常で、ほんの少しの奇跡を見つける物語.
 
-</div>
+**now** — CSP-S · NOIP, and the road toward 省选<br>
+**desk** — Arch Linux · Wayland · VS Code<br>
+**listening** — 22/7 · スリーズブーケ · Dazbee · Kaya
 
-<h2>📝 学习轨迹</h2></summary>
+#### maintaining
 
-**正在学习**
-- CSP - S
-- NOIP
-- TypeScript
-
-**未来计划**
-- 冲击 NOIP / 省选
+- [AtCoder-Helper](https://github.com/Kaumkly/AtCoder-Helper) — browse, translate, register and submit AtCoder without leaving VS Code · [marketplace](https://marketplace.visualstudio.com/items?itemName=Hoshino.atc-helper)
+- [Neuro OJ](https://github.com/Neuro-OJ/neuro-oj) — a judge for AI olympiads and certifications (IOAI / NOAI / LMCC): objective, code, LLM-engineering and Kaggle-style artifact tasks · [neuro-oj.icu](https://neuro-oj.icu)
+- [Dress](https://github.com/Cute-Dress/Dress) — 好耶，是女装 · a community archive, backups and PRs welcome
 
 <details>
-<summary><h2>📫 联系我</h2></summary>
+<summary><sub>shelf — older, smaller, still mine</sub></summary>
 
-- **邮箱**: luogu_dnj@outlook.com
-- **Bilibili**: [Transparent-fish](https://space.bilibili.com/3493107286936399)
-- **luogu**: [Cheese_zzz ](https://www.luogu.com.cn/user/766220)
-- **Blog**: [Blog](https://www.cheese-zzz.cloud/)
+- [OI-Start](https://github.com/Kaumkly/OI-Start) — the C++ IO bits I got tired of rewriting
+- [AirChat](https://github.com/Kaumkly/AirChat) — a chat room in Go, built over a New Year holiday
+- [Mizuki](https://github.com/Kaumkly/Mizuki) — the Astro theme the blog runs on
+- [luogu-markdown-editor](https://github.com/Kaumkly/luogu-markdown-editor) — a mirror kept alive at [mark.cheese-zzz.cloud](https://mark.cheese-zzz.cloud/)
 
 </details>
 
-<!-- 5. 工具 -->
 <details>
-<summary><h2>💡 工具</h2></summary>
+<summary><sub>numbers, if you're curious</sub></summary>
 
-<div align="center">
+<br>
 
-[![Arch](https://skillicons.dev/icons?i=github,arch,vscode,ts,wayland&theme=light)](https://skillicons.dev)  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=Kaumkly&show_icons=true&include_all_commits=true&hide_border=true&theme=dark">
+  <img alt="GitHub stats" src="https://github-stats-extended.vercel.app/api?username=Kaumkly&show_icons=true&include_all_commits=true&hide_border=true">
+</picture>
 
-</div>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs?username=Kaumkly&langs_count=4&hide_border=true&theme=dark">
+  <img alt="Top languages" src="https://github-stats-extended.vercel.app/api/top-langs?username=Kaumkly&langs_count=4&hide_border=true">
+</picture>
 
 </details>
+
+---
+
+<sub><a href="https://www.cheese-zzz.cloud/">blog</a> · <a href="https://www.luogu.com.cn/user/766220">luogu</a> · <a href="https://space.bilibili.com/3493107286936399">bilibili</a> · <a href="https://x.com/Kaumkly">x</a> · <a href="mailto:luogu_dnj@outlook.com">mail</a></sub>
